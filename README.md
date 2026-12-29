@@ -133,16 +133,21 @@
 
 > **Как читать Test Results:** <code>PASSED</code> означает, что проверка совпала с ожидаемым результатом. <code>FAILED</code> означает, что assertion не совпал с фактическим ответом. Это повод проанализировать данные и ожидания; сам по себе failed assertion ещё не доказывает дефект приложения.
 
-## 📈 Активность GitHub
-
-Карточки ниже обновляются автоматически и показывают открытую статистику GitHub-аккаунта. Данные предоставляет сторонний сервис GitHub Readme Stats.
+## 🧭 Мой подход к тестированию
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bobr475&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bobr475&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
-  <br />
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=bobr475&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+
+| 🔍 Анализирую | 🧪 Проверяю |
+|:---:|:---:|
+| Разбираюсь в требованиях и сценариях | Проверяю позитивные и негативные случаи |
+
+| 📋 Документирую | 🐞 Фиксирую |
+|:---:|:---:|
+| Составляю чек-листы и тест-кейсы | Описываю найденные несоответствия |
+
 </div>
+
+**Мой принцип:** проверять не только успешный сценарий, но и то, как система ведёт себя при некорректных данных и нестандартных действиях пользователя.
 
 ## 📬 Контакты
 
