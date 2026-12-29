@@ -146,10 +146,24 @@
 
 ## 📬 Контакты
 
-Открыт к общению, обратной связи и предложениям по junior QA-позициям.
+<div align="center">
 
-- **Telegram:** [@Iroslavlove](https://t.me/Iroslavlove)
-- **Email:** [pabgmobael32@gmail.com](mailto:pabgmobael32@gmail.com)
+  <h3>💬 Будем на связи!</h3>
+  <p>Есть вопросы по моим работам, предложения или интересная QA-вакансия?<br/>Напиши мне — буду рад знакомству и обратной связи! 🤝</p>
+
+  <a href="https://t.me/Iroslavlove">
+    <img src="https://img.shields.io/badge/Telegram-%40Iroslavlove-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Написать в Telegram" />
+  </a>
+  &nbsp;
+  <a href="mailto:pabgmobael32@gmail.com">
+    <img src="https://img.shields.io/badge/Email-%20Написать-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Написать на email" />
+  </a>
+
+  <p>📨 <b>Telegram</b> — для быстрого общения</p>
+  <p>✉️ <b>Email</b> — для предложений и подробных вопросов</p>
+  <p>🚀 Открыт к новым знакомствам, обратной связи и предложениям по Junior QA.</p>
+
+</div>
 
 ---
 
