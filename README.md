@@ -141,7 +141,7 @@
 
   <br/>
 
-  <img src="https://github-readme-stats.vercel.app/api?username=bobr475&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight&locale=ru" alt="Статистика GitHub на русском языке" />
+  <img src="https://github-readme-stats.vercel.app/api?username=bobr475&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight&locale=ru" alt="Статистика профиля GitHub" />
 
   <br/>
 
@@ -149,10 +149,6 @@
 
 </div>
 
-📌 **Что отображается:**
-- 📈 **Статистика профиля** — общие показатели активности GitHub.
-- 🗓️ **График вкладов** — изменения активности за последние 31 день.
-- 🔄 **Автоматическое обновление** — карточки получают данные из GitHub через внешние сервисы; обновление может происходить с задержкой из-за кэширования.
 
 ## 📬 Контакты
 
