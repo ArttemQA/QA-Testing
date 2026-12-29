@@ -149,7 +149,7 @@
 <div align="center">
 
   <h3>💬 Будем на связи!</h3>
-  <p>Есть вопросы по моим работам, предложения или интересная QA-вакансия?<br/>Напиши мне — буду рад знакомству и обратной связи! 🤝</p>
+  <p>Ищу возможность начать карьеру в QA и открыт к предложениям о работе на позицию Junior QA.<br/>Буду рад обратной связи и знакомству! 🤝</p>
 
   <a href="https://t.me/Iroslavlove">
     <img src="https://img.shields.io/badge/Telegram-%40Iroslavlove-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Написать в Telegram" />
