@@ -1,7 +1,7 @@
 <!-- ===== HERO ===== -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4B79A1&height=190&section=header&text=QA%20Testing%20Portfolio&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Manual%20QA%20%7C%20API%20Testing%20%7C%20SQL&descAlignY=59&descSize=17" width="100%" alt="QA Testing Portfolio banner" />
-  <h2>Привет! Я bobr475 👋</h2>
+  <h2>Привет! Я Артём 👋</h2>
   <p><b>Начинающий QA Engineer</b> · изучаю тестирование и собираю практику в одном месте</p>
   <p>
     <img src="https://img.shields.io/badge/Focus-Manual%20%26%20API%20QA-2563EB?style=for-the-badge" alt="Manual and API QA" />
