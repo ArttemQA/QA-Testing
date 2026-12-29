@@ -144,6 +144,15 @@
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=bobr475&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
 </div>
 
+## 📬 Контакты
+
+Открыт к общению, обратной связи и предложениям по junior QA-позициям.
+
+- **Telegram:** [@Iroslavlove](https://t.me/Iroslavlove)
+- **Email:** [pabgmobael32@gmail.com](mailto:pabgmobael32@gmail.com)
+
+---
+
 ## 🎯 Что дальше
 
 Планирую расширять портфолио: добавлять новые тест-кейсы и баг-репорты, сохранять Postman-коллекции в импортируемом JSON-формате и углублять практику API и SQL.
