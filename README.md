@@ -133,21 +133,26 @@
 
 > **Как читать Test Results:** <code>PASSED</code> означает, что проверка совпала с ожидаемым результатом. <code>FAILED</code> означает, что assertion не совпал с фактическим ответом. Это повод проанализировать данные и ожидания; сам по себе failed assertion ещё не доказывает дефект приложения.
 
-## 🧭 Мой подход к тестированию
+## 📊 Активность на GitHub
 
 <div align="center">
 
-| 🔍 Анализирую | 🧪 Проверяю |
-|:---:|:---:|
-| Разбираюсь в требованиях и сценариях | Проверяю позитивные и негативные случаи |
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,50:243B55,100:4B79A1&height=95&section=header&text=МОЯ%20АКТИВНОСТЬ&fontSize=28&fontColor=ffffff&animation=fadeIn&fontAlignY=55" width="100%" alt="Моя активность на GitHub" />
 
-| 📋 Документирую | 🐞 Фиксирую |
-|:---:|:---:|
-| Составляю чек-листы и тест-кейсы | Описываю найденные несоответствия |
+  <br/>
+
+  <img src="https://github-readme-stats.vercel.app/api?username=bobr475&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight&locale=ru" alt="Статистика GitHub на русском языке" />
+
+  <br/>
+
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bobr475&custom_title=Активность%20за%20последние%2031%20день&theme=tokyo-night&hide_border=true&area=true&radius=10&height=300" alt="График активности GitHub за последние 31 день" />
 
 </div>
 
-**Мой принцип:** проверять не только успешный сценарий, но и то, как система ведёт себя при некорректных данных и нестандартных действиях пользователя.
+📌 **Что отображается:**
+- 📈 **Статистика профиля** — общие показатели активности GitHub.
+- 🗓️ **График вкладов** — изменения активности за последние 31 день.
+- 🔄 **Автоматическое обновление** — карточки получают данные из GitHub через внешние сервисы; обновление может происходить с задержкой из-за кэширования.
 
 ## 📬 Контакты
 
