@@ -6,7 +6,7 @@
   <p>
     <img src="https://img.shields.io/badge/Focus-Manual%20%26%20API%20QA-2563EB?style=for-the-badge" alt="Manual and API QA" />
     <img src="https://img.shields.io/badge/Status-Learning-16A34A?style=for-the-badge" alt="Learning" />
-    <img src="https://komarev.com/ghpvc/?username=bobr475&style=for-the-badge&color=64748b&label=PROFILE+VIEWS" alt="Profile views" />
+    <img src="https://komarev.com/ghpvc/?username=ArttemQA&style=for-the-badge&color=64748b&label=PROFILE+VIEWS" alt="Profile views" />
   </p>
 </div>
 
@@ -142,11 +142,11 @@
 
   <br/>
 
-  <img src="https://github-readme-stats.vercel.app/api?username=bobr475&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight&locale=ru" alt="Статистика профиля GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ArttemQA&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight&locale=ru" alt="Статистика профиля GitHub" />
 
   <br/>
 
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bobr475&custom_title=Активность%20за%20последние%2031%20день&theme=tokyo-night&hide_border=true&area=true&radius=10&height=300" alt="График активности GitHub за последние 31 день" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ArttemQA&custom_title=Активность%20за%20последние%2031%20день&theme=tokyo-night&hide_border=true&area=true&radius=10&height=300" alt="График активности GitHub за последние 31 день" />
 
 </div>
 
@@ -183,8 +183,8 @@
 <div align="center">
   **Спасибо, что заглянули в мой репозиторий!**
 
-  <a href="https://github.com/bobr475?tab=repositories">Мои репозитории</a> ·
-  <a href="https://github.com/bobr475/QA-Testing">QA-Testing</a>
+  <a href="https://github.com/ArttemQA?tab=repositories">Мои репозитории</a> ·
+  <a href="https://github.com/ArttemQA/QA-Testing">QA-Testing</a>
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B79A1,50:243B55,100:141E30&height=100&section=footer" width="100%" alt="Footer decoration" />
 </div>
